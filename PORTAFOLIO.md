@@ -2,15 +2,15 @@
 
 ## Oroshi
 
-### Una forma de estudiar que muestra el progreso real
+### Aprender trading mediante práctica y decisiones revisables
 
-Oroshi reúne planificación, práctica y seguimiento en una experiencia que funciona en teléfono y PC. Está pensado para estudiantes que necesitan ordenar sus materias, mantener constancia y entender qué conocimientos dominan y cuáles necesitan otro repaso.
+Oroshi es una plataforma de estudio del trading para teléfono y PC. Está dirigida a personas que quieren aprender a interpretar mercados y practicar decisiones de forma estructurada antes de operar con dinero real. Su propuesta une una ruta de aprendizaje, ejercicios, simulación y seguimiento del progreso.
 
-El usuario puede organizar materias y metas, dividir objetivos grandes en sesiones pequeñas y practicar con preguntas o tarjetas. El repaso espaciado ayuda a volver sobre los temas en momentos oportunos. Un registro de sesiones permite reconocer el trabajo realizado y ajustar el plan según lo aprendido.
+El temario propuesto empieza por lectura de gráficos y velas, estructura y tendencias del mercado, planificación de operaciones, gestión del riesgo y psicología del trading. Cada tema puede incluir explicaciones breves, preguntas, escenarios para analizar y repasos espaciados. El usuario podrá practicar con datos históricos en una simulación, registrar por qué habría tomado una decisión y revisar después qué entendió, qué omitió y qué necesita estudiar otra vez.
 
-Los rangos son parte central de Oroshi. Se ganan mediante actividades relacionadas con aprender: completar ejercicios, repasar conocimientos, sostener una rutina o explicar un tema. El sistema distingue progreso de simple permanencia en pantalla. Las clasificaciones entre amistades o grupos se podrán activar voluntariamente, con controles de privacidad y una presentación que motive sin exponer notas personales.
+Los rangos son parte central de Oroshi. Se ganan mediante actividades de aprendizaje: completar ejercicios, repasar conceptos, mantener un diario de decisiones y demostrar que se entiende el riesgo de una operación. El sistema distingue progreso de simple permanencia en pantalla o ganancias simuladas. Las clasificaciones entre amistades o grupos se podrán activar voluntariamente, con controles de privacidad.
 
-Oroshi conecta así dos necesidades: una herramienta de estudio práctica y una sensación clara de avance. Su diseño debe permitir empezar con una sola materia, comprender la siguiente acción y continuar desde cualquier dispositivo.
+Oroshi conecta una ruta educativa con la práctica deliberada. Su diseño debe permitir empezar desde los fundamentos, entender qué estudiar después y continuar desde cualquier dispositivo. El objetivo es enseñar un proceso de análisis y autocontrol; la plataforma no necesita dar señales de compra o venta para resultar útil.
 
 ## Plataforma social
 

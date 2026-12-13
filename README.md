@@ -14,7 +14,7 @@ Diseñamos productos alrededor de una necesidad clara. Cada proyecto define a qu
 
 | Proyecto | Dirección |
 | --- | --- |
-| **Oroshi** | Plataforma de estudio para teléfono y PC con práctica activa, planificación y progresión por rangos. |
+| **Oroshi** | Plataforma para aprender trading desde teléfono y PC: lectura de gráficos, gestión del riesgo, práctica simulada y progresión por rangos. |
 | **Plataforma social** | Comunidades con salas orientadas a actividades, conocimiento reutilizable y reconocimiento por ayudar. |
 | **Plugins creativos para Claude** | Herramientas que conectan asistencia de IA con Blockbench, Blender y flujos de creación para Minecraft y Roblox. |
 | **Ember OS** | Sistema de escritorio personalizado para automatización, con un asistente de voz y texto integrado. |
