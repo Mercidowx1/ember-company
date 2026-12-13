@@ -14,10 +14,10 @@ Diseñamos productos alrededor de una necesidad clara. Cada proyecto define a qu
 
 | Proyecto | Dirección |
 | --- | --- |
-| **Oroshi** | Plataforma para aprender trading desde teléfono y PC: lectura de gráficos, gestión del riesgo, práctica simulada y progresión por rangos. |
-| **Rondará** | Red social de comunidades con mural, salas para actividades, espacios personalizables y conocimiento reutilizable. |
-| **Plugins creativos para Claude** | Herramientas que conectan asistencia de IA con Blockbench, Blender y flujos de creación para Minecraft y Roblox. |
-| **Ember OS** | Sistema de escritorio personalizado para automatización, con un asistente de voz y texto integrado. |
+| **Oroshi** | Plataforma comunicativa para estudiar trading desde teléfono y PC, con grupos, práctica simulada y progresión por rangos. |
+| **Rondará** | Red social con murales, salas para actividades y personalización gratuita; las decoraciones de perfil son opcionales. |
+| **Plugins creativos para Claude** | Soluciones a problemas concretos de creadores en Blockbench, Blender y flujos para Minecraft y Roblox. |
+| **Ember OS** | Sistema de escritorio para automatización con asistente de voz y texto, rutinas, espacios de trabajo y control de permisos. |
 
 Las descripciones completas, objetivos y funciones de cada proyecto están en el [portafolio](PORTAFOLIO.md). An [English overview is available here](README.en.md).
 
