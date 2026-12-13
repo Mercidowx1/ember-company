@@ -7,7 +7,7 @@ Ember Company is an independent company founded by **Ethan Mateo Ramírez**. Eth
 ## Portfolio
 
 - **Oroshi:** a trading education platform for phone and PC. It combines chart reading, risk management, simulated practice, decision journals, and optional rankings that reflect learning progress.
-- **Community platform:** spaces for text, voice, and events, with purpose driven rooms, reusable community knowledge, and recognition for helpful contributions.
+- **Rondará:** a community social network with personal and group walls, customizable spaces, purposeful text and voice rooms, and reusable community knowledge.
 - **Creative plugins for Claude:** connectors that let artists and developers inspect, edit, review, and export 3D work across Blockbench, Blender, Minecraft, and Roblox workflows.
 - **Ember OS:** a personalized Linux desktop experience for automation, with an integrated voice and text assistant, visible permissions, and modular actions.
 

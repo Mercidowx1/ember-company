@@ -12,17 +12,21 @@ Los rangos son parte central de Oroshi. Se ganan mediante actividades de aprendi
 
 Oroshi conecta una ruta educativa con la práctica deliberada. Su diseño debe permitir empezar desde los fundamentos, entender qué estudiar después y continuar desde cualquier dispositivo. El objetivo es enseñar un proceso de análisis y autocontrol; la plataforma no necesita dar señales de compra o venta para resultar útil.
 
-## Plataforma social
+## Rondará
 
 ### Comunidades que conversan, crean y conservan lo aprendido
 
-La plataforma social de Ember Company se organiza alrededor de grupos, canales, mensajes, voz y eventos. Su objetivo es ayudar a las personas a reunirse por intereses y llevar sus conversaciones a actividades compartidas. La interfaz, identidad y funciones se diseñarán para esta experiencia propia.
+Rondará es la red social de Ember Company para reunir personas por intereses y llevar sus conversaciones a actividades compartidas. Combina grupos, canales, mensajes, voz y eventos con un mural personal y murales de comunidad. Cada espacio puede expresar su identidad mediante colores, organización y presentación visual propios.
+
+**Mural personal y de comunidad.** Las personas pueden publicar avances, imágenes, preguntas, recursos y convocatorias en un espacio fácil de recorrer. Los murales de comunidad sirven para destacar proyectos y actividades, mientras los canales permiten conversar en tiempo real. El usuario puede ordenar lo que sigue y elegir qué novedades quiere ver.
 
 **Salas con objetivo.** Una comunidad puede abrir una sala para estudiar, desarrollar un proyecto, jugar o conversar. Cada sala muestra su propósito y puede incluir una meta, un tiempo definido y un cierre donde los participantes registren lo que lograron. Esto facilita encontrar el espacio adecuado y volver a participar.
 
 **Memoria útil.** Las respuestas valiosas pueden convertirse en guías, preguntas frecuentes o recursos de la comunidad. Se conserva quién aportó el contenido y cuándo se revisó, para que la información no desaparezca entre mensajes antiguos.
 
 **Reconocimiento por contribuir.** La plataforma puede destacar a quienes ayudan, organizan actividades y mantienen recursos útiles. Los roles y agradecimientos reflejan aportes concretos a la comunidad. Herramientas de moderación, reportes y controles de privacidad acompañan esta estructura desde su diseño.
+
+**Personalización accesible.** Los ajustes esenciales de apariencia, organización y accesibilidad estarán disponibles gratuitamente. La monetización se centrará en decoraciones opcionales del perfil, con elementos visuales gratuitos y otros de pago. Las funciones principales de conversación y comunidad no dependerán de comprar cosméticos.
 
 La experiencia inicial se centrará en grupos que ya comparten una actividad. Sus necesidades reales orientarán las funciones de voz, eventos y descubrimiento que se desarrollen después.
 

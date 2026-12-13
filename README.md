@@ -15,7 +15,7 @@ Diseñamos productos alrededor de una necesidad clara. Cada proyecto define a qu
 | Proyecto | Dirección |
 | --- | --- |
 | **Oroshi** | Plataforma para aprender trading desde teléfono y PC: lectura de gráficos, gestión del riesgo, práctica simulada y progresión por rangos. |
-| **Plataforma social** | Comunidades con salas orientadas a actividades, conocimiento reutilizable y reconocimiento por ayudar. |
+| **Rondará** | Red social de comunidades con mural, salas para actividades, espacios personalizables y conocimiento reutilizable. |
 | **Plugins creativos para Claude** | Herramientas que conectan asistencia de IA con Blockbench, Blender y flujos de creación para Minecraft y Roblox. |
 | **Ember OS** | Sistema de escritorio personalizado para automatización, con un asistente de voz y texto integrado. |
 
@@ -24,7 +24,7 @@ Las descripciones completas, objetivos y funciones de cada proyecto están en el
 ## Forma de trabajar
 
 - **Aprendizaje comprobable:** Oroshi hace visible el avance mediante práctica y repaso, además del tiempo dedicado.
-- **Comunidades con propósito:** la plataforma social ayuda a convertir conversaciones en colaboración y conocimiento útil.
+- **Comunidades con propósito:** Rondará ayuda a convertir conversaciones en colaboración y conocimiento útil.
 - **Creación con control:** los plugins creativos muestran lo que van a modificar y permiten revisar los resultados.
 - **Automatización clara:** Ember OS organiza acciones y permisos de forma comprensible para quien utiliza el equipo.
 
